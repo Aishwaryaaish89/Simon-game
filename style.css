@@ -1,0 +1,44 @@
+body{
+    background-color: #121926;
+    text-align: center;
+}
+h1{
+    font-family: cursive;
+    color: azure;
+}
+h2{
+    font-family:cursive;
+    color: bisque;
+    opacity: 0.5;
+}
+.container{
+    display: flex;
+    justify-content: center;
+}
+.btn{
+    height: 200px;
+    width: 200px;
+    margin: 1.8rem;
+    border: 5px solid #4064a1;
+    border-radius: 20%;
+}
+.green{
+    background-color:#2ea63a;
+    
+}
+.red{
+    background-color:#ab1b38;
+}
+.yellow{
+    background-color:#a1ab1b;
+}
+.purple{
+    background-color:#251bab;
+}
+.flash{
+    background-color: bisque;
+}
+.userFlash{
+    background-color: darkgreen;
+    
+}
